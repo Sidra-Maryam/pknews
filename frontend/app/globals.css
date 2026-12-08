@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Merriweather:wght@300;400;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #1a1a1a;
+  font-family: 'Merriweather', Georgia, serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.card-title { color: #1a1a1a; text-decoration: none; display: block; }
+.card-title:hover { color: #c0392b; }
+.news-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px 24px; }
+@media (max-width: 1023px) {
+  .news-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .news-grid { grid-template-columns: 1fr; }
+}
+
+.lang-ur, .lang-ur * {
+  font-family: 'Noto Nastaliq Urdu', serif !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  font-style: normal !important;
+}
+.lang-ur .lang-switch { font-family: system-ui, sans-serif !important; }
+.lang-ur h1, .lang-ur h2, .lang-ur h3 { line-height: 1.9 !important; }
+.lang-ur p { line-height: 2.2 !important; }
+.lang-ur .article-content { line-height: 2.4 !important; }
+.lang-ur .article-content blockquote { border-left: none !important; border-right: 3px solid #c0392b; }
+.lang-ur .article-content ul, .lang-ur .article-content ol { padding-left: 0 !important; padding-right: 24px; }
+.lang-ur .site-footer p { font-size: 12px !important; line-height: 1.9 !important; }
+.lang-ur .site-footer a { font-size: 12px !important; line-height: 1.9 !important; }
+.lang-ur .site-footer h3 { font-size: 18px !important; line-height: 1.6 !important; }
+.lang-ur .site-footer h4 { font-size: 13px !important; line-height: 1.6 !important; }
+.lang-ur .site-footer .footer-copy { font-size: 11px !important; line-height: 1.8 !important; }
+.lang-ur { --ur-zoom: 0.75; }
+.lang-ur main h1,
+.lang-ur main h2,
+.lang-ur main h3,
+.lang-ur main p,
+.lang-ur main .meta { zoom: var(--ur-zoom); }
+.lang-ur main li > p { zoom: 1; }
