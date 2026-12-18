@@ -17,3 +17,10 @@ frontend/out/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Database dumps and backups
+*.sql
+
+# Other env files
+.env.*
+!.env.example
